@@ -6,7 +6,7 @@
 
 Drop in files, paste screenshots, write code blocks, set reminders, and split a note into tabs. Fully offline, right where you work.
 
-![Windows](https://img.shields.io/badge/Windows-10+-blue) ![Linux](https://img.shields.io/badge/Linux-AppImage-orange) ![macOS](https://img.shields.io/badge/macOS-13+%20Apple%20Silicon-lightgrey) [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow?style=flat&logo=buy-me-a-coffee)](https://buymeacoffee.com/betterstickies)
+![Windows](https://img.shields.io/badge/Windows-10+-blue) ![Linux](https://img.shields.io/badge/Linux-AppImage-orange) ![macOS](https://img.shields.io/badge/macOS-15+%20Apple%20Silicon-lightgrey) [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow?style=flat&logo=buy-me-a-coffee)](https://buymeacoffee.com/betterstickies)
 <br><br>
 <img src="images/quick-capture.webp" alt="Better Stickies notes on a desktop: a checklist, a meeting note with a reminder, a code snippet, file shortcuts and a note with a picture background" width="700">
 <br><br>
@@ -19,7 +19,7 @@ Drop in files, paste screenshots, write code blocks, set reminders, and split a 
 |----------|------|-------|
 | Windows | `.exe` | Windows 10+ |
 | Linux | `.AppImage` | Works on most distros |
-| macOS | `.dmg` | Apple Silicon, macOS 13+ |
+| macOS | `.dmg` | Apple Silicon, macOS 15+ |
 
 **New in 1.4:** Search becomes a notes browser with a live preview, notes gain lists, highlighting, colored code and sound clips, every window gets a fresh look, and each note is saved in its own file with a daily backup. [Release notes](https://github.com/himasphere/betterstickies/releases/tag/v1.4.0)
 
