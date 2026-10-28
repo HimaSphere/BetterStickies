@@ -17,11 +17,11 @@ Drop in files, paste screenshots, write code blocks, set reminders, and split a 
 
 | Platform | File | Notes |
 |----------|------|-------|
-| Windows | `.exe` | Windows 10+ |
+| Windows | `_Setup.exe` | Windows 10+, installs just for you |
 | Linux | `.AppImage` | Works on most distros |
 | macOS | `.dmg` | Apple Silicon, macOS 15+ |
 
-**New in 1.4:** Search becomes a notes browser with a live preview, notes gain lists, highlighting, colored code and sound clips, every window gets a fresh look, and each note is saved in its own file with a daily backup. [Release notes](https://github.com/himasphere/betterstickies/releases/tag/v1.4.0)
+**New in 1.5:** a toolbar over the text you select, find in a note, your latest notes in the tray menu, code blocks in the note's colors, redesigned Settings, an installer on Windows and native Wayland on Linux. [Release notes](https://github.com/himasphere/betterstickies/releases/tag/v1.5.0)
 
 </div>
 
@@ -121,7 +121,7 @@ Hover over an image link or a PDF shortcut to see a preview without opening the 
 
 The free version has one limit: **4 notes**. Extra note pages (tabs) share those 4 slots. Everything else works the same in both versions.
 
-Premium unlocks **unlimited notes**, and tabs stop counting toward the limit. It is a one-time purchase: **pay once, use forever**.
+Premium unlocks **unlimited notes**, and tabs stop counting toward the limit. It is a one-time purchase: **pay once, use forever**. There is one download for everyone: after buying, click **Activate Premium…** under About in the ☰ menu.
 
 <div align="center">
 
@@ -155,13 +155,15 @@ chmod +x BetterStickies*.AppImage
 ```
 
 **Linux: Wayland issues**
+
+Turn **Use native Wayland** on or off in Settings › General › Startup and restart, or choose for one launch:
 ```bash
-QT_QPA_PLATFORM=xcb ./BetterStickies*.AppImage
+BETTERSTICKIES_PLATFORM=xcb ./BetterStickies*.AppImage
 ```
 
 **Windows: SmartScreen warning**
 
-Click "More info" → "Run anyway". The app isn't signed yet.
+Click "More info" → "Run anyway". The setup isn't signed yet.
 
 **Reset everything**
 
