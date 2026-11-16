@@ -6,7 +6,7 @@
 
 Drop in files, paste screenshots, write code blocks, set reminders, and split a note into tabs. Fully offline, right where you work.
 
-![Windows](https://img.shields.io/badge/Windows-10+-blue) ![Linux](https://img.shields.io/badge/Linux-AppImage-orange) ![macOS](https://img.shields.io/badge/macOS-15+%20Apple%20Silicon-lightgrey) [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow?style=flat&logo=buy-me-a-coffee)](https://buymeacoffee.com/betterstickies)
+![Windows](https://img.shields.io/badge/Windows-10%20(1809)%2B%20%7C%2011-blue) ![Linux](https://img.shields.io/badge/Linux-AppImage-orange) ![macOS](https://img.shields.io/badge/macOS-15+%20Apple%20Silicon-lightgrey) [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow?style=flat&logo=buy-me-a-coffee)](https://buymeacoffee.com/betterstickies)
 <br><br>
 <img src="images/quick-capture.webp" alt="Better Stickies notes on a desktop: a checklist, a meeting note with a reminder, a code snippet, file shortcuts and a note with a picture background" width="700">
 <br><br>
@@ -17,11 +17,11 @@ Drop in files, paste screenshots, write code blocks, set reminders, and split a 
 
 | Platform | File | Notes |
 |----------|------|-------|
-| Windows | `_Setup.exe` | Windows 10+, installs just for you |
+| Windows | `_Setup.exe` | Windows 10 (version 1809 or later) or Windows 11, installs just for you |
 | Linux | `.AppImage` | Works on most distros |
 | macOS | `.dmg` | Apple Silicon, macOS 15+ |
 
-**New in 1.5:** a toolbar over the text you select, find in a note, your latest notes in the tray menu, code blocks in the note's colors, redesigned Settings, an installer on Windows and native Wayland on Linux. [Release notes](https://github.com/himasphere/betterstickies/releases/tag/v1.5.0)
+**New in 1.6.5:** dock the hub to the edge of your screen as a slim rail above your side notes, move a side note's tab from its right-click menu, and side notes on KDE Plasma as a native Wayland app. 1.6 brought side notes (dock a note to the left or right edge of your screen as a slim tab, one click from open: drag it there on Windows and macOS, or use the right-click menu; as a native Wayland app, docking works on KDE Plasma only), Archive for finished notes, pasting a link onto selected words, and a lighter look. [Release notes](https://github.com/himasphere/betterstickies/releases/tag/v1.6.5)
 
 </div>
 
@@ -121,7 +121,7 @@ Hover over an image link or a PDF shortcut to see a preview without opening the 
 
 The free version has one limit: **4 notes**. Extra note pages (tabs) share those 4 slots. Everything else works the same in both versions.
 
-Premium unlocks **unlimited notes**, and tabs stop counting toward the limit. It is a one-time purchase: **pay once, use forever**. There is one download for everyone: after buying, click **Activate Premium…** under About in the ☰ menu.
+Premium unlocks **unlimited notes**, and tabs stop counting toward the limit. It is a one-time purchase: **pay once, use forever**. There is one download for everyone: buy Premium, then click **Activate Premium…** under About in the app's ☰ menu (on up to 5 computers per account).
 
 <div align="center">
 
@@ -156,14 +156,15 @@ chmod +x BetterStickies*.AppImage
 
 **Linux: Wayland issues**
 
-Turn **Use native Wayland** on or off in Settings › General › Startup and restart, or choose for one launch:
+Turn off **Use native Wayland** in Settings › General › Startup and restart, or launch once with:
 ```bash
 BETTERSTICKIES_PLATFORM=xcb ./BetterStickies*.AppImage
 ```
+The [Troubleshooting guide](https://betterstickies.com/guide/troubleshooting) lists every difference.
 
 **Windows: SmartScreen warning**
 
-Click "More info" → "Run anyway". The setup isn't signed yet.
+Click "More info" → "Run anyway". The app isn't signed yet.
 
 **Reset everything**
 
@@ -182,6 +183,6 @@ Built by [Hima](https://github.com/himasphere) · [betterstickies.com](https://b
 
 Better Stickies was previously named **OpenStickies**. Releases v2.x below the 1.x line are from that era; version numbers restarted at 1.0.0 with the rename.
 
-BetterStickies is proprietary software. This repo is for free version releases only, no source code.
+BetterStickies is proprietary software. This repo holds release files only, no source code.
 
 </div>
