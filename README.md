@@ -21,7 +21,9 @@ Drop in files, paste screenshots, write code blocks, set reminders, and split a 
 | Linux | `.AppImage` | Works on most distros |
 | macOS | `.dmg` | Apple Silicon, macOS 15+ |
 
-**New in 1.6.5:** dock the hub to the edge of your screen as a slim rail above your side notes, move a side note's tab from its right-click menu, and side notes on KDE Plasma as a native Wayland app. 1.6 brought side notes (dock a note to the left or right edge of your screen as a slim tab, one click from open: drag it there on Windows and macOS, or use the right-click menu; as a native Wayland app, docking works on KDE Plasma only), Archive for finished notes, pasting a link onto selected words, and a lighter look. [Release notes](https://github.com/himasphere/betterstickies/releases/tag/v1.6.5)
+**New in 1.7:** up to ten pages in a note, one shortcut to bring every note to the front (Ctrl+Alt+B, or ⌃⌥B on a Mac; on Linux it needs a one-time setup), slim side note tabs you can drag into order, Copy Image, Italian, and a signed Windows setup. [Release notes](https://github.com/himasphere/betterstickies/releases/tag/v1.7.0)
+
+Also in the [Microsoft Store](https://apps.microsoft.com/detail/9NS7LLQJX1QG) · [Mac App Store](https://apps.apple.com/app/better-stickies/id6829862780?mt=12) · [Flathub](https://flathub.org/apps/com.betterstickies.BetterStickies) · [Snap Store](https://snapcraft.io/betterstickies)
 
 </div>
 
@@ -31,11 +33,15 @@ Drop in files, paste screenshots, write code blocks, set reminders, and split a 
 
 ### Note tabs
 
-A note is no longer a single sheet. Split it into up to 3 pages behind tabs, and search reads every page, even in hidden notes.
+A note is no longer a single sheet. Split it into up to ten pages behind tabs, and search reads every page, even in hidden notes.
 
 <p align="center">
   <img src="images/note-tabs.webp" alt="Note tabs with multiple pages" width="600">
 </p>
+
+### Side notes and Archive
+
+Dock a note to the left or right edge of your screen and it waits as a slim tab, one click from open. Drag it there on Windows and macOS, or use the right-click menu; as a native Wayland app, docking works on KDE Plasma only. Notes you're done with go to the Archive: off your desktop, still in Search.
 
 ### Search, now a notes browser
 
@@ -111,7 +117,7 @@ Hover over an image link or a PDF shortcut to see a preview without opening the 
 - **Export**: save all your notes, or just one from Search, as text, Markdown or JSON
 - **Text direction**: per note, left to right, right to left or automatic
 - **Start at login**: your notes and reminders are there after every reboot (Linux and the Windows download; not in the Flatpak yet)
-- **Your language**: English, Arabic (right-to-left), Chinese, French, German, Hindi, Indonesian, Japanese, Korean, Polish, Portuguese, Russian and Spanish
+- **Your language**: English, Arabic (right-to-left), Chinese, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian and Spanish
 - **On macOS**: notes appear on every Space, and global shortcuts work out of the box (⌃⌥N for a new note)
 - **Fully offline**: no accounts, no cloud, no tracking
 
@@ -164,7 +170,7 @@ The [Troubleshooting guide](https://betterstickies.com/guide/troubleshooting) li
 
 **Windows: SmartScreen warning**
 
-Click "More info" → "Run anyway". The app isn't signed yet.
+The setup is signed by Zurqa Tech for Advanced Technologies LLC. Windows may still warn about a new download: click "More info", check that publisher name, then "Run anyway".
 
 **Reset everything**
 
